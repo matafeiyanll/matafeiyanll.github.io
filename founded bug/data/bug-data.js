@@ -1688,7 +1688,7 @@ window.BUG_DATA = [
     "Bug ID": "MDEV-37704",
     "Bug Link": "https://jira.mariadb.org/browse/MDEV-37704",
     "Bug Type": "Logical Bug",
-    "Status": "Fixed",
+    "Status": "Confirmed",
     "Method": "FPMT"
   },
   {
@@ -1697,7 +1697,7 @@ window.BUG_DATA = [
     "Bug ID": "MDEV-37729",
     "Bug Link": "https://jira.mariadb.org/browse/MDEV-37729",
     "Bug Type": "Logical Bug",
-    "Status": "Fixed",
+    "Status": "Confirmed",
     "Method": "FPMT"
   },
   {
@@ -1715,7 +1715,7 @@ window.BUG_DATA = [
     "Bug ID": "#66322",
     "Bug Link": "https://github.com/pingcap/tidb/issues/66322",
     "Bug Type": "Logical Bug",
-    "Status": "Confirmed",
+    "Status": "Fixed",
     "Method": "FPMT"
   },
   {
@@ -1959,6 +1959,15 @@ window.BUG_DATA = [
     "Bug Link": "https://github.com/polardb/polardbx-sql/issues/258",
     "Bug Type": "Logical Bug",
     "Status": "Fixed",
+    "Method": "FPMT"
+  },
+  {
+    "Program": "PostgreSQL",
+    "ID": 1,
+    "Bug ID": "#19801",
+    "Bug Link": "https://www.postgresql.org/message-id/19801-980bafdd39d7e3c5@postgresql.org",
+    "Bug Type": "Logical Bug",
+    "Status": "Waiting",
     "Method": "FPMT"
   },
   {
@@ -5434,5 +5443,437 @@ window.BUG_DATA = [
     "Bug Type": "Logical Bug",
     "Status": "Fixed",
     "Method": "VECT"
+  },
+  {
+    "Program": "Apache AGE",
+    "ID": 1,
+    "Bug ID": "#2480",
+    "Bug Link": "https://github.com/apache/age/issues/2480",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Apache AGE",
+    "ID": 2,
+    "Bug ID": "#2481",
+    "Bug Link": "https://github.com/apache/age/issues/2481",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 1,
+    "Bug ID": "#4405",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/4405",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 2,
+    "Bug ID": "#5116",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/5116",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 3,
+    "Bug ID": "#5117",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/5117",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 4,
+    "Bug ID": "#5360",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/5360",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 5,
+    "Bug ID": "#5362",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/5362",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 6,
+    "Bug ID": "#5363",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/5363",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 7,
+    "Bug ID": "#9579",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/9579",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 8,
+    "Bug ID": "#9580",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/9580",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 9,
+    "Bug ID": "#10307",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/10307",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 10,
+    "Bug ID": "#10308",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/10308",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 11,
+    "Bug ID": "#11081",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/11081",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 12,
+    "Bug ID": "#11082",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/11082",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "ArcadeDB",
+    "ID": 13,
+    "Bug ID": "#11083",
+    "Bug Link": "https://github.com/ArcadeData/arcadedb/issues/11083",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "FalkorDB",
+    "ID": 1,
+    "Bug ID": "#2081",
+    "Bug Link": "https://github.com/FalkorDB/FalkorDB/issues/2081",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "FalkorDB",
+    "ID": 2,
+    "Bug ID": "#3227",
+    "Bug Link": "https://github.com/FalkorDB/FalkorDB/issues/3227",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "FalkorDB",
+    "ID": 3,
+    "Bug ID": "#3228",
+    "Bug Link": "https://github.com/FalkorDB/FalkorDB/issues/3228",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "FalkorDB",
+    "ID": 4,
+    "Bug ID": "#3315",
+    "Bug Link": "https://github.com/FalkorDB/FalkorDB/issues/3315",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "FalkorDB",
+    "ID": 5,
+    "Bug ID": "#3637",
+    "Bug Link": "https://github.com/FalkorDB/FalkorDB/issues/3637",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "HugeGraph",
+    "ID": 1,
+    "Bug ID": "#3479",
+    "Bug Link": "https://github.com/apache/hugegraph/issues/3479",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "HugeGraph",
+    "ID": 2,
+    "Bug ID": "#3480",
+    "Bug Link": "https://github.com/apache/hugegraph/issues/3480",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "JanusGraph",
+    "ID": 1,
+    "Bug ID": "#5113",
+    "Bug Link": "https://github.com/JanusGraph/janusgraph/issues/5113",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "JanusGraph",
+    "ID": 2,
+    "Bug ID": "#5148",
+    "Bug Link": "https://github.com/JanusGraph/janusgraph/issues/5148",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "JanusGraph",
+    "ID": 3,
+    "Bug ID": "#5147",
+    "Bug Link": "https://github.com/JanusGraph/janusgraph/issues/5147",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 1,
+    "Bug ID": "#668",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/668",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 2,
+    "Bug ID": "#669",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/669",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 3,
+    "Bug ID": "#696",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/696",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 4,
+    "Bug ID": "#697",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/697",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 5,
+    "Bug ID": "#698",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/698",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 6,
+    "Bug ID": "#720",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/720",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 7,
+    "Bug ID": "#721",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/721",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "LadybugDB",
+    "ID": 8,
+    "Bug ID": "#1483",
+    "Bug Link": "https://github.com/LadybugDB/ladybug/issues/1483",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 1,
+    "Bug ID": "#4208",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/4208",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 2,
+    "Bug ID": "#4456",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/4456",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 3,
+    "Bug ID": "#4457",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/4457",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 4,
+    "Bug ID": "#4458",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/4458",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 5,
+    "Bug ID": "#4459",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/4459",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Memgraph",
+    "ID": 6,
+    "Bug ID": "#5091",
+    "Bug Link": "https://github.com/memgraph/memgraph/issues/5091",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Neo4j",
+    "ID": 1,
+    "Bug ID": "#13783",
+    "Bug Link": "https://github.com/neo4j/neo4j/issues/13783",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Neo4j",
+    "ID": 2,
+    "Bug ID": "#13866",
+    "Bug Link": "https://github.com/neo4j/neo4j/issues/13866",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "Neo4j",
+    "ID": 3,
+    "Bug ID": "#14008",
+    "Bug Link": "https://github.com/neo4j/neo4j/issues/14008",
+    "Bug Type": "Performance Bug",
+    "Status": "Fixed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 1,
+    "Bug ID": "TINKERPOP-3316",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3316",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 2,
+    "Bug ID": "TINKERPOP-3315",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3315",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 3,
+    "Bug ID": "TINKERPOP-3311",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3311",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 4,
+    "Bug ID": "TINKERPOP-3312",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3312",
+    "Bug Type": "Performance Bug",
+    "Status": "Waiting",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 5,
+    "Bug ID": "TINKERPOP-3313",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3313",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "TinkerGraph",
+    "ID": 6,
+    "Bug ID": "TINKERPOP-3314",
+    "Bug Link": "https://issues.apache.org/jira/browse/TINKERPOP-3314",
+    "Bug Type": "Performance Bug",
+    "Status": "Confirmed",
+    "Method": "GraphSymPerf"
   }
 ];

@@ -11,6 +11,7 @@ const state = {
     { method: "FMU", file: "FMU.xlsx" },
     { method: "RIFT", file: "RIFT.xlsx" },
     { method: "VECT", file: "VECT.xlsx" },
+    { method: "GraphSymPerf", file: "GraphSymPerf.xlsx" },
   ],
   search: "",
   program: "all",

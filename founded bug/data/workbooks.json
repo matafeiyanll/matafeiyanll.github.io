@@ -22,7 +22,7 @@
   {
     "method": "FPMT",
     "file": "FPMT.xlsx",
-    "count": 44
+    "count": 45
   },
   {
     "method": "DMLScope",
@@ -48,5 +48,10 @@
     "method": "VECT",
     "file": "VECT.xlsx",
     "count": 93
+  },
+  {
+    "method": "GraphSymPerf",
+    "file": "GraphSymPerf.xlsx",
+    "count": 48
   }
 ]
