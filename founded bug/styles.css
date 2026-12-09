@@ -38,18 +38,33 @@ h1 span { font-weight: 500; }
 h1 b { font-weight: 600; }
 .title-line { width: 64px; height: 6px; margin: 28px auto 38px; background: #2d5b91; }
 
-.method-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 22px; }
+.method-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
 .method-tab {
-  padding: 9px 16px;
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  min-width: min(108px, 100%);
+  max-width: 100%;
+  padding: 10px 16px;
   border: 1px solid #d3dbea;
   border-radius: 4px;
   background: #fff;
   color: #526078;
-  font-size: 14px;
+  font-size: 1.125rem;
   font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: anywhere;
   cursor: pointer;
 }
-.method-tab span { margin-left: 5px; color: #8b96a8; font-size: 12px; }
+.method-tab span { color: var(--muted); font-size: .9375rem; }
 .method-tab:hover { border-color: var(--navy); color: var(--navy); }
 .method-tab.is-active { border-color: var(--navy); background: var(--navy); color: #fff; }
 .method-tab.is-active span { color: #dce4f3; }
@@ -131,8 +146,6 @@ tbody tr:hover { background: #e9edf8; }
   .filters { grid-template-columns: 1fr 1fr; }
   .search-field { grid-column: 1 / -1; }
   #reset-button { width: 100%; }
-  .method-tabs { justify-content: flex-start; overflow-x: auto; padding-bottom: 4px; }
-  .method-tab { white-space: nowrap; }
 }
 
 @media (max-width: 560px) {

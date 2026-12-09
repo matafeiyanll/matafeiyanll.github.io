@@ -5875,5 +5875,329 @@ window.BUG_DATA = [
     "Bug Type": "Performance Bug",
     "Status": "Confirmed",
     "Method": "GraphSymPerf"
+  },
+  {
+    "Program": "MySQL",
+    "ID": 1,
+    "Bug ID": "#121644",
+    "Bug Link": "https://bugs.mysql.com/bug.php?id=121644",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MySQL",
+    "ID": 2,
+    "Bug ID": "#121645",
+    "Bug Link": "https://bugs.mysql.com/bug.php?id=121645",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MySQL",
+    "ID": 3,
+    "Bug ID": "#121735",
+    "Bug Link": "https://bugs.mysql.com/bug.php?id=121735",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 1,
+    "Bug ID": "MDEV-42157",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42157",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 2,
+    "Bug ID": "MDEV-42158",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42158",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 3,
+    "Bug ID": "MDEV-42160",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42160",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 4,
+    "Bug ID": "MDEV-42066",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42066",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 5,
+    "Bug ID": "MDEV-42147",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42147",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 6,
+    "Bug ID": "MDEV-42150",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42150",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "MariaDB",
+    "ID": 7,
+    "Bug ID": "MDEV-42153",
+    "Bug Link": "https://jira.mariadb.org/browse/MDEV-42153",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 1,
+    "Bug ID": "PS-12009",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12009",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 2,
+    "Bug ID": "PS-12010",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12010",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 3,
+    "Bug ID": "PS-12011",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12011",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 4,
+    "Bug ID": "PS-12012",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12012",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 5,
+    "Bug ID": "PS-12013",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12013",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 6,
+    "Bug ID": "PS-12014",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12014",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 7,
+    "Bug ID": "PS-12015",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12015",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "Percona",
+    "ID": 8,
+    "Bug ID": "PS-12016",
+    "Bug Link": "https://perconadev.atlassian.net/browse/PS-12016",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 1,
+    "Bug ID": "#298",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/298",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 2,
+    "Bug ID": "#299",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/299",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 3,
+    "Bug ID": "#300",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/300",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 4,
+    "Bug ID": "#301",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/301",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 5,
+    "Bug ID": "#302",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/302",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "PolarDB",
+    "ID": 6,
+    "Bug ID": "#303",
+    "Bug Link": "https://github.com/polardb/polardbx-sql/issues/303",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 1,
+    "Bug ID": "#72925",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72925",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 2,
+    "Bug ID": "#72928",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72928",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 3,
+    "Bug ID": "#72929",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72929",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 4,
+    "Bug ID": "#72930",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72930",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 5,
+    "Bug ID": "#72931",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72931",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 6,
+    "Bug ID": "#72932",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72932",
+    "Bug Type": "Logical Bug",
+    "Status": "Confirmed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 7,
+    "Bug ID": "#72936",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72936",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 8,
+    "Bug ID": "#72937",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72937",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "TiDB",
+    "ID": 9,
+    "Bug ID": "#72939",
+    "Bug Link": "https://github.com/pingcap/tidb/issues/72939",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "DuckDB",
+    "ID": 1,
+    "Bug ID": "#28338",
+    "Bug Link": "https://github.com/duckdb/duckdb/issues/28338",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "DuckDB",
+    "ID": 2,
+    "Bug ID": "#27474",
+    "Bug Link": "https://github.com/duckdb/duckdb/issues/27474",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
+  },
+  {
+    "Program": "DuckDB",
+    "ID": 3,
+    "Bug ID": "#28372",
+    "Bug Link": "https://github.com/duckdb/duckdb/issues/28372",
+    "Bug Type": "Logical Bug",
+    "Status": "Fixed",
+    "Method": "ValScope++"
   }
 ];

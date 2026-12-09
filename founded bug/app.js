@@ -12,6 +12,7 @@ const state = {
     { method: "RIFT", file: "RIFT.xlsx" },
     { method: "VECT", file: "VECT.xlsx" },
     { method: "GraphSymPerf", file: "GraphSymPerf.xlsx" },
+    { method: "ValScope++", file: "ValScope++.xlsx" },
   ],
   search: "",
   program: "all",

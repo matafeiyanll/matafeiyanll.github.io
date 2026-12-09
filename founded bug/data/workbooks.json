@@ -53,5 +53,10 @@
     "method": "GraphSymPerf",
     "file": "GraphSymPerf.xlsx",
     "count": 48
+  },
+  {
+    "method": "ValScope++",
+    "file": "ValScope++.xlsx",
+    "count": 36
   }
 ]
