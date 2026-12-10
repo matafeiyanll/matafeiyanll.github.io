@@ -14,7 +14,7 @@ window.SEDS_DATA.publications = [
     "venueFull": "In ACM Transactions on Computer Systems, 2027"
   },
   {
-    "title": "GrapySymPerf: Detecting Missed Optimizations in Graph Databases via Short-Circuit and Symmetry Transformations",
+    "title": "GraphSymPerf: Detecting Missed Optimizations in Graph Databases via Short-Circuit and Symmetry Transformations",
     "topics": ["database-security"],
     "authors": "Li Lin, Yuxuan Qin, Liehang Chen, Wensheng Dou, Bin Wu, Lingfeng Bao, Wenchao Zhou.",
     "venue": "VLDB",
