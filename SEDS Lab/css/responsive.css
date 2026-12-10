@@ -1,0 +1,53 @@
+@media(max-width:1000px) {
+  nav{gap:0}nav a,nav button{padding:15px 11px}.people{grid-template-columns:repeat(3,1fr)}.bugs-toolbar{flex-wrap:wrap}.bugs-toolbar .search{flex-basis:100%}.hero{gap:15px}.hero-art img{width:240px}.home-news{flex-wrap:wrap;
+  gap:12px 22px}.contact-grid{gap:35px}.home-links{gap:20px}
+}
+
+@media(max-width:680px) {
+  .wrap{width:calc(100% - 36px)}.brand-row{height:100px}.zju-logo{width:174px;
+  height:55px}.lab-logo{width:145px;
+  height:55px}nav{overflow-x:auto;
+  justify-content:flex-start}nav a,nav button{font-size:14px;
+  padding:14px 13px}nav button{margin:0}.hero{grid-template-columns:1fr;
+  padding:40px 0;
+  min-height:0}.hero h1{font-size:36px}.hero-art{display:none}.hero-copy{font-size:16px}.home-news{padding:21px 0}.home-news a{flex-basis:100%;
+  order:3}.home-news .award{margin-left:auto}.home-links{grid-template-columns:1fr;
+  gap:0;
+  padding-top:22px}.home-links>a{border-right:0;
+  border-bottom:1px solid #dfe5ef;
+  padding:20px 0}.home-links h2{margin:7px 0}.home-links p{margin-bottom:0}.page-title{padding:35px 0 20px}h1{font-size:34px}.page-title .eyebrow{font-size:11px}.people{grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px 16px}.person img{width:110px;
+  height:154px}.person h3{font-size:19px}.person p{font-size:13px}.person .topic{font-size:14px}.section-line h2{font-size:22px}.pub-year{grid-template-columns:1fr;
+  gap:5px}.pub-year>h2{font-size:27px}.toolbar{padding:15px;
+  gap:10px;
+  flex-wrap:wrap}.toolbar label{min-width:0;
+  flex:1}.bugs-toolbar label{flex-basis:42%}.toolbar select{font-size:14px}.news-banner{padding:28px;
+  gap:20px}.award-mark{font-size:60px}.news-banner h2{font-size:27px}.news-article>h2{font-size:24px}.article-links{flex-wrap:wrap}.contact-grid{grid-template-columns:1fr;
+  gap:25px}.contact-main h2{font-size:26px}.contact-card{padding:25px}.table-meta{flex-direction:column;
+  gap:5px}footer .wrap{flex-wrap:wrap;
+  gap:8px 25px}footer .wrap a:last-child{flex-basis:100%}main{padding-bottom:45px}.pagination{gap:16px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html{scroll-behavior:auto}
+}
+/* Retain the full lab name and the newer compact publication layout. */
+.brand-row { height: 150px; }
+.lab-logo { width: 330px; height: 110px; }
+.hero-art img { width: 340px; }
+@media(max-width:680px) {
+  .brand-row { height: auto; min-height: 205px; flex-direction: column; justify-content: center; gap: 15px; padding: 18px 0; }
+  .zju-logo { width: 200px; height: 58px; }
+  .lab-logo { width: 300px; height: 98px; }
+  nav { flex-wrap: wrap; overflow: visible; justify-content: center; }
+  nav a, nav button { padding: 10px 12px; }
+  nav button { margin: 0; }
+  .news-card { grid-template-columns: 1fr; }
+  .news-card-art { min-height: 180px; border-right: 0; border-bottom: 1px solid var(--grid); }
+  .news-card-copy { padding: 24px; }
+  .news-card-copy h2 { font-size: 22px; }
+  .news-detail h1 { font-size: 25px; }
+  .news-stats { padding: 18px 8px; gap: 8px; }
+  .news-stats dd { font-size: 32px; }
+}
+@media(prefers-reduced-motion:reduce) { .news-card { transition: none; } }

@@ -1,0 +1,56 @@
+.contact-grid {
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:75px;
+  margin-top:20px
+}
+
+.contact-main .tag {
+  display:inline-block;
+  background:var(--stripe);
+  color:var(--navy);
+  margin-bottom:23px;
+  font-size:14px
+}
+
+.contact-main h2 {
+  font-size:30px
+}
+
+.contact-main h3 {
+  margin-top:32px
+}
+
+.contact-main p {
+  color:#526078;
+  line-height:1.95
+}
+
+.contact-card {
+  background:var(--stripe);
+  padding:35px
+}
+
+.contact-card ul {
+  padding-left:22px
+}
+
+.contact-card li {
+  margin-bottom:8px
+}
+
+.contact-card .email {
+  font-size:21px;
+  font-weight:650;
+  overflow-wrap:anywhere
+}
+
+.contact-card hr {
+  border:0;
+  border-top:1px solid var(--grid);
+  margin:26px 0
+}
+
+.contact-card p:last-child {
+  margin-bottom:0
+}

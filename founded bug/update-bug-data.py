@@ -1,16 +1,18 @@
 """Rebuild data/bug-data.js from the Excel workbooks in data/.
 
-This script uses only the Python standard library. It reads the first worksheet
-from every workbook registered in data/workbooks.json and keeps the Excel files
-as the source of truth for the website fallback data.
+This script uses only the Python standard library. It auto-discovers .xlsx files,
+reads their first worksheets and regenerates the shared data/manifest for both
+websites. Optional watch mode rebuilds after workbook saves settle.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import posixpath
 import re
 import sys
+import time
 import zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -117,36 +119,109 @@ def read_workbook(path: Path) -> list[dict]:
             for index, header in enumerate(headers)
             if header
         }
-        normalized = {header: record.get(header, "") for header in EXPECTED_HEADERS}
+        normalized = {
+            header: value.strip() if isinstance(value, str) else value
+            for header in EXPECTED_HEADERS
+            for value in [record.get(header, "")]
+        }
         if normalized["Program"] and normalized["Bug ID"]:
             records.append(normalized)
     return records
 
 
 def write_text_atomic(path: Path, text: str) -> None:
+    if path.is_file() and path.read_text(encoding="utf-8") == text:
+        return
     temporary = path.with_name(f".{path.name}.tmp")
     temporary.write_text(text, encoding="utf-8", newline="\n")
     temporary.replace(path)
 
 
-def main() -> int:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8-sig"))
-    all_records: list[dict] = []
+def workbook_files(data_dir: Path) -> list[Path]:
+    """Ignore Excel's temporary lock files and discover new workbooks automatically."""
+    return sorted(
+        (p for p in data_dir.iterdir()
+         if p.is_file() and p.suffix.lower() == ".xlsx" and not p.name.startswith("~$")),
+        key=lambda p: p.name.casefold(),
+    )
 
-    for entry in manifest:
-        workbook_path = DATA_DIR / entry["file"]
-        if not workbook_path.is_file():
-            raise FileNotFoundError(f"Missing workbook: {workbook_path}")
+
+def rebuild(data_dir: Path = DATA_DIR) -> int:
+    manifest_path = data_dir / "workbooks.json"
+    previous = json.loads(manifest_path.read_text(encoding="utf-8-sig")) if manifest_path.exists() else []
+    order = {entry["file"]: index for index, entry in enumerate(previous)}
+    files = sorted(workbook_files(data_dir), key=lambda p: (order.get(p.name, len(order)), p.name.casefold()))
+    manifest = []
+    all_records: list[dict] = []
+    seen_methods: set[str] = set()
+    for workbook_path in files:
         records = read_workbook(workbook_path)
-        entry["count"] = len(records)
+        methods = {str(row["Method"]) for row in records if row["Method"]}
+        if len(methods) > 1:
+            raise ValueError(f"{workbook_path.name}: use one Method per workbook, found {sorted(methods)}")
+        method = next(iter(methods), workbook_path.stem)
+        if method in seen_methods:
+            raise ValueError(f"{workbook_path.name}: duplicate Method {method!r} in multiple workbooks")
+        seen_methods.add(method)
+        for row in records:
+            row["Method"] = row["Method"] or method
+            if not re.match(r"^https?://", str(row["Bug Link"]), re.I):
+                raise ValueError(f"{workbook_path.name}: invalid Bug Link for {row['Bug ID']}")
+        entry = {"method": method, "file": workbook_path.name, "count": len(records)}
+        manifest.append(entry)
         all_records.extend(records)
-        print(f"{entry['method']}: {len(records)} records")
+        print(f"{method}: {len(records)} records")
 
     manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
     fallback_text = "window.BUG_DATA = " + json.dumps(all_records, ensure_ascii=False, indent=2) + ";\n"
-    write_text_atomic(MANIFEST_PATH, manifest_text)
-    write_text_atomic(OUTPUT_PATH, fallback_text)
+    fallback_text += "window.BUG_MANIFEST = " + json.dumps(manifest, ensure_ascii=False, indent=2) + ";\n"
+    # Parse and validate every workbook before replacing either published file.
+    write_text_atomic(data_dir / "bug-data.js", fallback_text)
+    write_text_atomic(manifest_path, manifest_text)
     print(f"Updated data/bug-data.js with {len(all_records)} records.")
+    return len(all_records)
+
+
+def snapshot(data_dir: Path) -> tuple:
+    return tuple((p.name, p.stat().st_mtime_ns, p.stat().st_size) for p in workbook_files(data_dir))
+
+
+def watch(data_dir: Path, interval: float) -> None:
+    """Wait for a stable file snapshot; retry partial/locked saves without losing good data."""
+    print(f"Watching {data_dir}. Save an Excel file to rebuild; Ctrl+C to stop.", flush=True)
+    applied = None
+    observed = None
+    last_error = None
+    while True:
+        try:
+            current = snapshot(data_dir)
+            if current == observed and current != applied:
+                rebuild(data_dir)
+                applied = current
+                last_error = None
+                print("Both bug pages are ready. Refresh your browser.", flush=True)
+            observed = current
+        except Exception as error:
+            if str(error) != last_error:
+                print(f"Waiting for a valid workbook save: {error}", file=sys.stderr, flush=True)
+                last_error = str(error)
+        time.sleep(interval)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Auto-discover Excel files and rebuild both website bug lists.")
+    parser.add_argument("--watch", action="store_true", help="Rebuild automatically whenever Excel files change")
+    parser.add_argument("--interval", type=float, default=1.0, help="Watch interval in seconds (default: 1)")
+    args = parser.parse_args()
+    if args.interval < 0.1:
+        parser.error("--interval must be at least 0.1 seconds")
+    if args.watch:
+        try:
+            watch(DATA_DIR, args.interval)
+        except KeyboardInterrupt:
+            print("\nStopped watching.")
+    else:
+        rebuild()
     return 0
 
 

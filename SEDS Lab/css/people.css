@@ -1,0 +1,76 @@
+.section-line {
+  display:flex;
+  align-items:center;
+  gap:18px;
+  border-bottom:1px solid var(--grid);
+  margin:20px 0 30px;
+  padding-bottom:12px
+}
+
+.section-line h2 {
+  margin:0
+}
+
+.section-line span {
+  color:var(--muted);
+  font-size:14px
+}
+
+.people {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:38px 30px;
+  margin-bottom:55px
+}
+
+.people.people-intro {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 15px;
+}
+
+.people-intro .person { width: min(100%, 280px); }
+.person-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 14px; }
+.person-links a { overflow-wrap: anywhere; }
+
+.person {
+  text-align:center
+}
+
+.person img {
+  width:150px;
+  height:210px;
+  object-fit:contain;
+  background:#fff;
+  border-radius:0;
+  border:1px solid var(--grid);
+  margin-bottom:13px
+}
+
+.person h3 {
+  margin:0 0 3px;
+  font-family:Georgia,serif;
+  font-size:22px
+}
+
+.person p {
+  font-size:14px;
+  margin:2px 0;
+  color:var(--muted)
+}
+
+.person .role {
+  display:inline-block;
+  background:var(--stripe);
+  color:var(--navy);
+  padding:1px 9px;
+  margin:7px 0
+}
+
+.person .topic {
+  color:var(--text);
+  margin:7px auto 0;
+  max-width:255px;
+  line-height:1.5
+}

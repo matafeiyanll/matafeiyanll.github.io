@@ -6201,3 +6201,65 @@ window.BUG_DATA = [
     "Method": "ValScope++"
   }
 ];
+window.BUG_MANIFEST = [
+  {
+    "method": "SQLess",
+    "file": "SQLess.xlsx",
+    "count": 22
+  },
+  {
+    "method": "QTRAN",
+    "file": "QTRAN.xlsx",
+    "count": 24
+  },
+  {
+    "method": "ValScope",
+    "file": "ValScope.xlsx",
+    "count": 67
+  },
+  {
+    "method": "SmartFuzz",
+    "file": "SmartFuzz.xlsx",
+    "count": 61
+  },
+  {
+    "method": "FPMT",
+    "file": "FPMT.xlsx",
+    "count": 45
+  },
+  {
+    "method": "DMLScope",
+    "file": "DMLScope.xlsx",
+    "count": 25
+  },
+  {
+    "method": "SchemaMorph",
+    "file": "SchemaMorph.xlsx",
+    "count": 21
+  },
+  {
+    "method": "FMU",
+    "file": "FMU.xlsx",
+    "count": 128
+  },
+  {
+    "method": "RIFT",
+    "file": "RIFT.xlsx",
+    "count": 119
+  },
+  {
+    "method": "VECT",
+    "file": "VECT.xlsx",
+    "count": 93
+  },
+  {
+    "method": "GraphSymPerf",
+    "file": "GraphSymPerf.xlsx",
+    "count": 48
+  },
+  {
+    "method": "ValScope++",
+    "file": "ValScope++.xlsx",
+    "count": 36
+  }
+];
