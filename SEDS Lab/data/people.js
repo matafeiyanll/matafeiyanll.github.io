@@ -93,16 +93,16 @@ window.SEDS_DATA.people = [
   // },
 
   // Yijie Xu
-  {
-    id: "yijie-xu",
-    name: {"zh":"徐一杰","en":"Yijie Xu"},
-    photo: "yijie-xu.jpg",
-    current: true,
-    school: {"en":"Xiamen University","zh":"厦门大学"},
-    level: {"en":"Undergraduate student","zh":"本科生"},
-    period: {"en":"May 2026 - Present","zh":"2026.05 — 至今"},
-    research: {"en":"Text-to-SQL","zh":"Text-to-SQL"},
-  },
+  // {
+  //   id: "yijie-xu",
+  //   name: {"zh":"徐一杰","en":"Yijie Xu"},
+  //   photo: "yijie-xu.jpg",
+  //   current: true,
+  //   school: {"en":"Xiamen University","zh":"厦门大学"},
+  //   level: {"en":"Undergraduate student","zh":"本科生"},
+  //   period: {"en":"May 2026 - Present","zh":"2026.05 — 至今"},
+  //   research: {"en":"Text-to-SQL","zh":"Text-to-SQL"},
+  // },
 
   // Yueqi Jiang
   {
